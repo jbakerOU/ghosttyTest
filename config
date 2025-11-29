@@ -1,0 +1,7 @@
+# appearance
+
+theme = catppuccin-frappe.conf 
+font-family = "Monaspace Xenon"
+window-title-font-family = "Monaspace Xenon"
+background-opacity = 0.6
+background-blur-radius = 7
